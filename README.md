@@ -369,7 +369,7 @@ This project is licensed under the ISC License.
 
 # 👨‍💻 Developer
 
-Sagar Singh Khangarot
+SAGAR SINGH KHANGAROT
 
 GitHub:
 https://github.com/MrSAGARSINGH
